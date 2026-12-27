@@ -1,0 +1,476 @@
+[
+  {
+    "candidate_id": "P01",
+    "decision": "把变化的参数写进归纳命题",
+    "condition": {
+      "content": "限制与缩放后，确有可传递的假设，新增参数的累计损失能计入目标。",
+      "evidence_ids": [
+        "F159",
+        "F182"
+      ]
+    },
+    "action": {
+      "content": "把变化的参数写进归纳命题",
+      "evidence_ids": [
+        "F159",
+        "F182"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "159 的逐层精度；182 的局部根恒等式",
+      "evidence_ids": [
+        "F159",
+        "F182"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "比较直接重置所付的总损失与保存新参数的代价。",
+      "probe": "连续下推两次，给出精确继承式和累计损失。",
+      "reroute": "原假设不随下推传递或损失压过增益时改做全局估计。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P02",
+    "decision": "迭代可重复的严格增益",
+    "condition": {
+      "content": "独立副本可组合、资格可重复且有严格净收益。",
+      "evidence_ids": [
+        "F192",
+        "F161"
+      ]
+    },
+    "action": {
+      "content": "迭代可重复的严格增益",
+      "evidence_ids": [
+        "F192",
+        "F161"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "192 方差/次数与 161 同态密度；159 的纤维不能直接相乘",
+      "evidence_ids": [
+        "F192",
+        "F161",
+        "F159"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "和加大单次搜索相比，检查两块后产物还可否作为同型输入。",
+      "probe": "算出收益与代价的更新律，并查密度、次数等原约束是否保持。",
+      "reroute": "只有等号、复制丢失资格或收益成本同比增长，退回有限见证或重设中间观测。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P03",
+    "decision": "组合低维极值体检验候选界",
+    "condition": {
+      "content": "对组合封闭、能精确计算组合因子的维数极值问题。",
+      "evidence_ids": [
+        "F087",
+        "F088"
+      ]
+    },
+    "action": {
+      "content": "组合低维极值体检验候选界",
+      "evidence_ids": [
+        "F087",
+        "F088"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "087 极性与二项式因子；088 投影体体积比",
+      "evidence_ids": [
+        "F087",
+        "F088"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "与对任意体做变分相比，先找组合运算的测度及对偶公式。",
+      "probe": "合成两个合法候选，保留组合因子，与目标维数常数精确比较。",
+      "reroute": "越界就回验反例；相等只得到等号候选；类对乘积不封闭则换构造。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P04",
+    "decision": "在产生损失的区域保留符号",
+    "condition": {
+      "content": "目标可利用符号且能定位取模亏损；仅共用对取模时机的判断。",
+      "evidence_ids": [
+        "F362",
+        "F086"
+      ]
+    },
+    "action": {
+      "content": "在产生损失的区域保留符号",
+      "evidence_ids": [
+        "F362",
+        "F086"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "跨族只支持取模时机；源轨迹的分部积分为 362 单例",
+      "evidence_ids": [
+        "F362",
+        "F086"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "先分清损失来自主项取模还是停留太久，后者更适合占据时间估计。",
+      "probe": "冻结最坏尺度，先验零均值或导数恒等式，再算边界和尺度和。",
+      "reroute": "余项不可吸收、目标为总变差或核没有消去时，换绝对界或细分时间窗。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P05",
+    "decision": "把可行性变成分离泛函检验",
+    "condition": {
+      "content": "在适当拓扑中可用分离定理，测试对象覆盖所需方向。",
+      "evidence_ids": [
+        "F342",
+        "F087"
+      ]
+    },
+    "action": {
+      "content": "把可行性变成分离泛函检验",
+      "evidence_ids": [
+        "F342",
+        "F087"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "342 的锥等式勘误；087 的中位点存在性",
+      "evidence_ids": [
+        "F342",
+        "F087"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "与直接扰动候选解相比，现成配对能否检测一个障碍？",
+      "probe": "写可动子空间与锥，找一个必要配对；要证存在则说明全体泛函为何足够。",
+      "reroute": "非正配对先检验测试对象资格；非凸或极限不闭时改显式构造。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P06",
+    "decision": "按所需边缘分布反推辅助域",
+    "condition": {
+      "content": "对称条带的可行基概率、所需的一维边界律及尖锐体积常数。",
+      "evidence_ids": [
+        "F087"
+      ]
+    },
+    "action": {
+      "content": "按所需边缘分布反推辅助域",
+      "evidence_ids": [
+        "F087"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "对称 Mahler 稿；一般体稿为同族边界",
+      "evidence_ids": [
+        "F087"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "与优化同一截面常数相比，先测能否在一维消去权重。",
+      "probe": "写目标边界高度的分布，算圆与三角波的推前，再查解析实现和可行质量。",
+      "reroute": "边缘律吻合却没有联合可行性下界，停止外推，回查实几何分解。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P07",
+    "decision": "将反例完备归约到闭覆盖并在整块排除",
+    "condition": {
+      "content": "潜在反例完备地归约到固定域、能在整块排除且有误差契约。",
+      "evidence_ids": [
+        "F266",
+        "F119"
+      ]
+    },
+    "action": {
+      "content": "将反例完备归约到闭覆盖并在整块排除",
+      "evidence_ids": [
+        "F266",
+        "F119"
+      ]
+    },
+    "recovery": {
+      "content": "首轮 163 条因图搜索上限未决的记录全部经细分，末轮重验。",
+      "evidence_ids": [
+        "F266"
+      ]
+    },
+    "verification": {
+      "content": "266 的相容图；119 的区间配对不等式；有限秩 KL 检查缺归约",
+      "evidence_ids": [
+        "F266",
+        "F119",
+        "FKL"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "与解全部等式相比，试能否在一个盒内用保守必要条件一起排除。",
+      "probe": "先证反例有去处，追踪接缝与退化点并验证一个整盒，见独立的 Hellinger 核验。",
+      "reroute": "覆盖有洞就补边界；算到上限仍有悬盒，细分或换解析证法。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P08",
+    "decision": "倒推一步不能同时破坏的残局",
+    "condition": {
+      "content": "单步占一格的弱成形棋，条件胜局及其支撑能倒推。",
+      "evidence_ids": [
+        "F187"
+      ]
+    },
+    "action": {
+      "content": "倒推一步不能同时破坏的残局",
+      "evidence_ids": [
+        "F187"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "Snaky 三份证书在同一族",
+      "evidence_ids": [
+        "F187"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "与正向穷举相比，已有两个有明确支撑的条件胜局。",
+      "probe": "列出两支的必需己子、无敌子区域和交集，使同一枢轴同时备齐前提。",
+      "reroute": "若对手一手能击中全部分支，增加可达前提或改开局。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P09",
+    "decision": "沿退化族固定粗尺度、计算首个剩余项",
+    "condition": {
+      "content": "粗体积保持有界、扭转族存在、主误差能计算。",
+      "evidence_ids": [
+        "FKnot"
+      ]
+    },
+    "action": {
+      "content": "沿退化族固定粗尺度、计算首个剩余项",
+      "evidence_ids": [
+        "FKnot"
+      ]
+    },
+    "recovery": {
+      "content": "有界体积扭转族推翻初始误差猜想，作者证明含注入半径或短测地线修正的结果。",
+      "evidence_ids": [
+        "FKnot"
+      ]
+    },
+    "verification": {
+      "content": "作者的失败与修正；两态链是本文压力测试",
+      "evidence_ids": [
+        "FKnot"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "与扩大样本相比，优先寻找保持全部假设且可算主项的退化族。",
+      "probe": "固定或控制体积等粗量，把疑似小分母推向零，同时比较残差。",
+      "reroute": "残差无界即记录原题反例；若有统一下界则回到直接估计。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P10",
+    "decision": "从近解抽取参数族或对称轨道",
+    "condition": {
+      "content": "有限见证即可兑现命题，近解给出可核查骨架或对称性。",
+      "evidence_ids": [
+        "FGraph",
+        "FCap"
+      ]
+    },
+    "action": {
+      "content": "从近解抽取参数族或对称轨道",
+      "evidence_ids": [
+        "FGraph",
+        "FCap"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "Wagner 的挂叶族与 FunSearch 的轨道搜索；同谱及装箱作对照",
+      "evidence_ids": [
+        "FGraph",
+        "FCap",
+        "FSpectral",
+        "FBin"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "无约束扩大规模之前，比较固定骨架后是否仍有可调自由度。",
+      "probe": "验证近解保留哪些操作，改变一个参数或一个轨道，按原约束精确评价。",
+      "reroute": "对称闭包产生禁形，或评分与真假脱节，松开限制或换精确不变量。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P11",
+    "decision": "把额外选择压缩为待证的分解无关性",
+    "condition": {
+      "content": "指定分解的 A 型区间递归；选择无关性仍是待证义务。",
+      "evidence_ids": [
+        "FKL"
+      ]
+    },
+    "action": {
+      "content": "把额外选择压缩为待证的分解无关性",
+      "evidence_ids": [
+        "FKL"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "指定分解有证明，任意分解在该版本为猜想",
+      "evidence_ids": [
+        "FKL"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "若能定位额外选择，比继续算更多相同结果更值得检验其独立性。",
+      "probe": "在同一输入上作两种合法分解，追踪首次额外读取并比较结果。",
+      "reroute": "分解不存在就缩小适用域或换递归，数值相等后仍需选择无关的证明。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P12",
+    "decision": "由端点互易与正传递逼出逐步等号",
+    "condition": {
+      "content": "成稿的端点互易、非负传递与可见性同时满足。",
+      "evidence_ids": [
+        "F168"
+      ]
+    },
+    "action": {
+      "content": "由端点互易与正传递逼出逐步等号",
+      "evidence_ids": [
+        "F168"
+      ]
+    },
+    "recovery": {
+      "content": null,
+      "evidence_ids": []
+    },
+    "verification": {
+      "content": "成稿与顶层声明；二阶投影为本文反测",
+      "evidence_ids": [
+        "F168"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "直接构造局部逆映射吃力时，先检查一个严格亏损能否从终点看见。",
+      "probe": "把一个坐标的正亏损代入两步传递，计算实际终点观测。",
+      "reroute": "投影吞掉亏损、矩阵允许抵消或缺端点等式，改比较局部对象。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "P13",
+    "decision": "重算一个带符号的局部改变量",
+    "condition": {
+      "content": "把失败的局部改变量与调用全局定理所需的零计数逐项对照。",
+      "evidence_ids": [
+        "FW"
+      ]
+    },
+    "action": {
+      "content": "重算一个带符号的局部改变量",
+      "evidence_ids": [
+        "FW"
+      ]
+    },
+    "recovery": {
+      "content": "重算发现计数为 −2m，撤回旧证明及据此构造的两份手稿。",
+      "evidence_ids": [
+        "FW"
+      ]
+    },
+    "verification": {
+      "content": "只收录失败诊断；不存在已经成功的符号修补证据",
+      "evidence_ids": [
+        "FW"
+      ]
+    },
+    "new_problem_proposal": {
+      "competition": "与重复手术相比，用一次带定向的小模型检验改变量最省。",
+      "probe": "在同一符号约定下计两分支，代 m=1 核算零点条件。",
+      "reroute": "同号则冻结消去引理及依赖它的推论，寻找其他获准修改。",
+      "provenance": "本包建议，不作历史事实"
+    }
+  },
+  {
+    "candidate_id": "X01",
+    "decision": "把预计贡献 +1 的反向迹反复插入即可调零",
+    "counterevidence": [
+      "FW"
+    ],
+    "rationale": "更正后的贡献为 −1，违反消去定理的前提。"
+  },
+  {
+    "candidate_id": "X02",
+    "decision": "局部极值界总能按纤维相乘",
+    "counterevidence": [
+      "F159",
+      "F161"
+    ],
+    "rationale": "缺少分解或独立性；某些图上精确的乘法不能移到一般纤维。"
+  },
+  {
+    "candidate_id": "X03",
+    "decision": "样本全过或某个 Lean 文件存在就足以验收全称原题",
+    "counterevidence": [
+      "F266",
+      "FKL",
+      "FBin"
+    ],
+    "rationale": "缺整域映射、精确声明或统一保证。"
+  }
+]

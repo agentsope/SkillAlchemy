@@ -1,0 +1,134 @@
+[
+  {
+    "target": "R1",
+    "factor": "限制后是否保留原归纳接口",
+    "context_x": "相容根允许子问题重参数化",
+    "context_x_prime": "缺局部根",
+    "overall_relation": "changed",
+    "evidence_x": [
+      "F182"
+    ],
+    "evidence_x_prime": [
+      "F182"
+    ],
+    "confirmed_implicit_requirement": true,
+    "evidence_stated_boundary": "局部可解性是必要边界；x²+1 为可独立核对的小反例。",
+    "affected_components": [
+      "condition",
+      "action"
+    ]
+  },
+  {
+    "target": "R2",
+    "factor": "相同乘积操作能否完成原目标",
+    "context_x": "比较一次积的归一化值",
+    "context_x_prime": "要求任意幅度改进",
+    "overall_relation": "changed",
+    "evidence_x": [
+      "F087",
+      "F088"
+    ],
+    "evidence_x_prime": [
+      "F192",
+      "F161"
+    ],
+    "confirmed_implicit_requirement": true,
+    "evidence_stated_boundary": "后者增加了严格余量与可无限迭代两条义务。",
+    "affected_components": [
+      "condition",
+      "verification"
+    ]
+  },
+  {
+    "target": "R3",
+    "factor": "计算产物是否足以兑现量词",
+    "context_x": "有可验有限见证的反例或下界",
+    "context_x_prime": "要证明所有输入的性能",
+    "overall_relation": "changed",
+    "evidence_x": [
+      "FGraph",
+      "FCap"
+    ],
+    "evidence_x_prime": [
+      "FBin"
+    ],
+    "confirmed_implicit_requirement": true,
+    "evidence_stated_boundary": "有限见证与经验得分对应的验收方向不同。",
+    "affected_components": [
+      "action",
+      "verification"
+    ]
+  },
+  {
+    "target": "R4",
+    "factor": "有无反例到参数盒的完备映射",
+    "context_x": "连续域上存在完备归约",
+    "context_x_prime": "只验到有限秩",
+    "overall_relation": "changed",
+    "evidence_x": [
+      "F266",
+      "F119"
+    ],
+    "evidence_x_prime": [
+      "FKL"
+    ],
+    "confirmed_implicit_requirement": true,
+    "evidence_stated_boundary": "穷尽只能排除已证明被覆盖的范围。",
+    "affected_components": [
+      "verification"
+    ]
+  },
+  {
+    "target": "R5",
+    "factor": "局部改变量方向是否能调零",
+    "context_x": "旧稿正号",
+    "context_x_prime": "撤稿改正为负号",
+    "overall_relation": "changed",
+    "evidence_x": [
+      "FW"
+    ],
+    "evidence_x_prime": [
+      "FW"
+    ],
+    "confirmed_implicit_requirement": true,
+    "evidence_stated_boundary": "原零计数不成立，必须取消该证明依赖。",
+    "affected_components": [
+      "recovery",
+      "verification"
+    ]
+  },
+  {
+    "target": "复核",
+    "factor": "是否使用同一种区间算术",
+    "context_x": "量子信息中的浮点误差契约",
+    "context_x_prime": "布尔噪声中的整数区间",
+    "overall_relation": "invariant",
+    "evidence_x": [
+      "F266"
+    ],
+    "evidence_x_prime": [
+      "F119"
+    ],
+    "confirmed_implicit_requirement": false,
+    "evidence_stated_boundary": "保留了全覆盖且整盒排除的验证义务，未移植数值实现。",
+    "affected_components": [
+      "verification"
+    ]
+  },
+  {
+    "target": "复核",
+    "factor": "稀有辅助域的选择是否可复现",
+    "context_x": "对称体需要给定边缘分布",
+    "context_x_prime": "不同独立问题也需要同一构造",
+    "overall_relation": "unresolved",
+    "evidence_x": [
+      "F087"
+    ],
+    "evidence_x_prime": [],
+    "confirmed_implicit_requirement": false,
+    "evidence_stated_boundary": "同族一般体改用了另一方法，尚无独立正例。",
+    "affected_components": [
+      "verification"
+    ]
+  }
+]

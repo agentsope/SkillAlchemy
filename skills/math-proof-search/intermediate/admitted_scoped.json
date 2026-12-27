@@ -1,0 +1,86 @@
+[
+  {
+    "candidate_id": "P06",
+    "F_plus": [
+      "F087"
+    ],
+    "F_minus": [],
+    "sigma": "对称条带的可行基概率、所需的一维边界律及尖锐体积常数。",
+    "supported": true,
+    "consistent": true,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Scoped",
+    "rationale": "限定为原文支持的动作或故障诊断。跨域使用须当作新假设。"
+  },
+  {
+    "candidate_id": "P08",
+    "F_plus": [
+      "F187"
+    ],
+    "F_minus": [],
+    "sigma": "单步占一格的弱成形棋，条件胜局及其支撑能倒推。",
+    "supported": true,
+    "consistent": true,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Scoped",
+    "rationale": "限定为原文支持的动作或故障诊断。跨域使用须当作新假设。"
+  },
+  {
+    "candidate_id": "P09",
+    "F_plus": [
+      "FKnot"
+    ],
+    "F_minus": [],
+    "sigma": "粗体积保持有界、扭转族存在、主误差能计算。",
+    "supported": true,
+    "consistent": true,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Scoped",
+    "rationale": "限定为原文支持的动作或故障诊断。跨域使用须当作新假设。"
+  },
+  {
+    "candidate_id": "P11",
+    "F_plus": [
+      "FKL"
+    ],
+    "F_minus": [],
+    "sigma": "指定分解的 A 型区间递归；选择无关性仍是待证义务。",
+    "supported": true,
+    "consistent": true,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Scoped",
+    "rationale": "限定为原文支持的动作或故障诊断。跨域使用须当作新假设。"
+  },
+  {
+    "candidate_id": "P12",
+    "F_plus": [
+      "F168"
+    ],
+    "F_minus": [],
+    "sigma": "成稿的端点互易、非负传递与可见性同时满足。",
+    "supported": true,
+    "consistent": true,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Scoped",
+    "rationale": "限定为原文支持的动作或故障诊断。跨域使用须当作新假设。"
+  },
+  {
+    "candidate_id": "P13",
+    "F_plus": [
+      "FW"
+    ],
+    "F_minus": [],
+    "sigma": "把失败的局部改变量与调用全局定理所需的零计数逐项对照。",
+    "supported": true,
+    "consistent": true,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Scoped",
+    "rationale": "限定为原文支持的动作或故障诊断。跨域使用须当作新假设。"
+  }
+]

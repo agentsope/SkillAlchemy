@@ -1,0 +1,116 @@
+[
+  {
+    "candidate_id": "P01",
+    "F_plus": [
+      "F159",
+      "F182"
+    ],
+    "F_minus": [
+      "F160"
+    ],
+    "sigma": "限制与缩放后，确有可传递的假设，新增参数的累计损失能计入目标。",
+    "supported": true,
+    "consistent": true,
+    "reusable": true,
+    "reuse_basis": "cross_context_invariance",
+    "decision": "General",
+    "rationale": "连续下推两次，给出精确继承式和累计损失。仅作为新的操作化试验；共同操作的两个落点见 F159 / F182。"
+  },
+  {
+    "candidate_id": "P02",
+    "F_plus": [
+      "F192",
+      "F161"
+    ],
+    "F_minus": [
+      "F159"
+    ],
+    "sigma": "独立副本可组合、资格可重复且有严格净收益。",
+    "supported": true,
+    "consistent": true,
+    "reusable": true,
+    "reuse_basis": "cross_context_invariance",
+    "decision": "General",
+    "rationale": "算出收益与代价的更新律，并查密度、次数等原约束是否保持。仅作为新的操作化试验；共同操作的两个落点见 F192 / F161。"
+  },
+  {
+    "candidate_id": "P03",
+    "F_plus": [
+      "F087",
+      "F088"
+    ],
+    "F_minus": [],
+    "sigma": "对组合封闭、能精确计算组合因子的维数极值问题。",
+    "supported": true,
+    "consistent": true,
+    "reusable": true,
+    "reuse_basis": "cross_context_invariance",
+    "decision": "General",
+    "rationale": "合成两个合法候选，保留组合因子，与目标维数常数精确比较。仅作为新的操作化试验；共同操作的两个落点见 F087 / F088。"
+  },
+  {
+    "candidate_id": "P04",
+    "F_plus": [
+      "F362",
+      "F086"
+    ],
+    "F_minus": [],
+    "sigma": "目标可利用符号且能定位取模亏损；仅共用对取模时机的判断。",
+    "supported": true,
+    "consistent": true,
+    "reusable": true,
+    "reuse_basis": "cross_context_invariance",
+    "decision": "General",
+    "rationale": "冻结最坏尺度，先验零均值或导数恒等式，再算边界和尺度和。仅作为新的操作化试验；共同操作的两个落点见 F362 / F086。"
+  },
+  {
+    "candidate_id": "P05",
+    "F_plus": [
+      "F342",
+      "F087"
+    ],
+    "F_minus": [],
+    "sigma": "在适当拓扑中可用分离定理，测试对象覆盖所需方向。",
+    "supported": true,
+    "consistent": true,
+    "reusable": true,
+    "reuse_basis": "cross_context_invariance",
+    "decision": "General",
+    "rationale": "写可动子空间与锥，找一个必要配对；要证存在则说明全体泛函为何足够。仅作为新的操作化试验；共同操作的两个落点见 F342 / F087。"
+  },
+  {
+    "candidate_id": "P07",
+    "F_plus": [
+      "F266",
+      "F119"
+    ],
+    "F_minus": [
+      "FKL"
+    ],
+    "sigma": "潜在反例完备地归约到固定域、能在整块排除且有误差契约。",
+    "supported": true,
+    "consistent": true,
+    "reusable": true,
+    "reuse_basis": "cross_context_invariance",
+    "decision": "General",
+    "rationale": "先证反例有去处，追踪接缝与退化点并验证一个整盒，见独立的 Hellinger 核验。仅作为新的操作化试验；共同操作的两个落点见 F266 / F119。"
+  },
+  {
+    "candidate_id": "P10",
+    "F_plus": [
+      "FGraph",
+      "FCap"
+    ],
+    "F_minus": [
+      "FBin",
+      "FSpectral"
+    ],
+    "sigma": "有限见证即可兑现命题，近解给出可核查骨架或对称性。",
+    "supported": true,
+    "consistent": true,
+    "reusable": true,
+    "reuse_basis": "cross_context_invariance",
+    "decision": "General",
+    "rationale": "验证近解保留哪些操作，改变一个参数或一个轨道，按原约束精确评价。仅作为新的操作化试验；共同操作的两个落点见 FGraph / FCap。"
+  }
+]

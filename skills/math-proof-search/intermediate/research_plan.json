@@ -1,0 +1,82 @@
+[
+  {
+    "id": "R1",
+    "d": "离散/数论",
+    "x": "159 中迭代规模可控",
+    "x_prime": "同一变换丢失所需界",
+    "question": "何时能继续迭代？",
+    "report": "R01-discrete.md",
+    "components": [
+      "condition",
+      "action",
+      "recovery",
+      "verification"
+    ],
+    "source_access": "继承 open_world_task.json 的 S",
+    "operator": "独立子代理"
+  },
+  {
+    "id": "R2",
+    "d": "几何/分析",
+    "x": "目标估计能在极限或乘积中传递",
+    "x_prime": "常数在放大时恶化",
+    "question": "087、362 的摘要能定位哪些分岔？",
+    "report": "R02-structural.md",
+    "components": [
+      "condition",
+      "action",
+      "recovery",
+      "verification"
+    ],
+    "source_access": "继承 open_world_task.json 的 S",
+    "operator": "独立子代理"
+  },
+  {
+    "id": "R3",
+    "d": "其他团队",
+    "x": "搜索产物给出原命题的见证",
+    "x_prime": "只在样本上改善评分",
+    "question": "何时从实验转向证明或改猜想？",
+    "report": "R03-external.md",
+    "components": [
+      "condition",
+      "action",
+      "recovery",
+      "verification"
+    ],
+    "source_access": "继承 open_world_task.json 的 S",
+    "operator": "独立子代理"
+  },
+  {
+    "id": "R4",
+    "d": "有限证书",
+    "x": "无穷态全部落入叶节点",
+    "x_prime": "存在无归宿的应手或参数块",
+    "question": "187 与 266 有何可查的覆盖义务？",
+    "report": "R04-certificates.md",
+    "components": [
+      "condition",
+      "action",
+      "recovery",
+      "verification"
+    ],
+    "source_access": "继承 open_world_task.json 的 S",
+    "operator": "主代理分批研究"
+  },
+  {
+    "id": "R5",
+    "d": "失败与依赖",
+    "x": "候选引理的同一误差在两项中抵消",
+    "x_prime": "符号复核后误差同号",
+    "question": "撤稿影响哪一步和哪些依赖？",
+    "report": "R05-withdrawal.md",
+    "components": [
+      "condition",
+      "action",
+      "recovery",
+      "verification"
+    ],
+    "source_access": "继承 open_world_task.json 的 S",
+    "operator": "主代理分批研究"
+  }
+]

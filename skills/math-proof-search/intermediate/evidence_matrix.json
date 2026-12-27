@@ -1,0 +1,233 @@
+[
+  {
+    "id": "F159",
+    "family": "159 等差数列",
+    "report": "references/R01-discrete.md#d1",
+    "modality": "成稿、删节摘要、Lean 范围",
+    "context_x": "结构增益反复切换区域",
+    "treatment_x": "按坐标次数跟踪精度，使迭代成本能从高层向低层估算。",
+    "context_x_prime": "只有各纤维自身的极值上界",
+    "treatment_x_prime": "摘要 §2 记录无法推出乘法界。",
+    "evidence_scope": "成稿动作强，局部分岔有摘要；Lean 指倒数和推论。"
+  },
+  {
+    "id": "F182",
+    "family": "182 多项式差",
+    "report": "references/R01-discrete.md#d1",
+    "modality": "成稿、Lean 范围",
+    "context_x": "相交多项式有相容局部根",
+    "treatment_x": "由精确缩放恒等式传递禁差。",
+    "context_x_prime": "去掉局部根",
+    "treatment_x_prime": "本文 x²+1 模 3 反测使正密度版本失效。",
+    "evidence_scope": "一般多项式来自手稿，Lean 仅平方差。"
+  },
+  {
+    "id": "F192",
+    "family": "192 布尔傅里叶",
+    "report": "references/R01-discrete.md#d2",
+    "modality": "成稿、Lean 范围",
+    "context_x": "输出事件的次数代价可控",
+    "treatment_x": "组合保留的方差严格超过代价。",
+    "context_x_prime": "一次改进更强的有限阈值",
+    "treatment_x_prime": "仅推翻多数函数界不足以证明任意倍数。",
+    "evidence_scope": "成稿命题 2.3；探索顺序未知。"
+  },
+  {
+    "id": "F161",
+    "family": "161 Sidorenko",
+    "report": "references/R01-discrete.md#d2",
+    "modality": "成稿、Lean 范围",
+    "context_x": "严格亏损且宿主密度可变",
+    "treatment_x": "由张量幂精确放大亏损。",
+    "context_x_prime": "要求密度维持正下界",
+    "treatment_x_prime": "原张量幂的密度趋零；成稿另论平衡吹胀。",
+    "evidence_scope": "推论 1.2(i) 强；Lean 单个见证。"
+  },
+  {
+    "id": "F160",
+    "family": "160 van der Waerden 数",
+    "report": "references/R01-discrete.md#d3",
+    "modality": "成稿、Lean 范围",
+    "context_x": "证明下界须构造避免单色数列的着色",
+    "treatment_x": "控制随机翻色并使用数位积。",
+    "context_x_prime": "证明上界",
+    "treatment_x_prime": "从任意着色中迫出单色数列的量词方向相反。",
+    "evidence_scope": "仅作边界，翻色未单独蒸馏。"
+  },
+  {
+    "id": "F087",
+    "family": "087 Mahler",
+    "report": "references/R02-structural.md",
+    "modality": "成稿、分任务摘要、Lean 范围",
+    "context_x": "对称条带体、极性和尖锐体积常数",
+    "treatment_x": "乘积传播候选等号；透镜供均匀边界分布；支持函数用于中位点。",
+    "context_x_prime": "一般凸体失去成对条带",
+    "treatment_x_prime": "一般体稿改用锥与高斯投影，不能作为第二个独立成功例。",
+    "evidence_scope": "部件见 §§2–8；摘要任务分开；末端形式化。"
+  },
+  {
+    "id": "F088",
+    "family": "088 投影体",
+    "report": "references/R02-structural.md#s1",
+    "modality": "成稿、Lean 范围",
+    "context_x": "普适维数上界、乘积体合法",
+    "treatment_x": "乘积体积比在维数 20 越界。",
+    "context_x_prime": "只允许严格凸光滑体",
+    "treatment_x_prime": "直积不自动入类；需要严格逼近论证（本文边界）。",
+    "evidence_scope": "成稿与 20 维声明；已复算比较数。"
+  },
+  {
+    "id": "F362",
+    "family": "362 相对论 Vlasov–Maxwell",
+    "report": "references/R02-structural.md#s2",
+    "modality": "成稿、删节摘要、Lean 范围",
+    "context_x": "有符号驱动量在近光锥区取模亏损",
+    "treatment_x": "合并、沿轨迹积分、缩时窗控制余项。",
+    "context_x_prime": "直接在长窗逐项取模",
+    "treatment_x_prime": "摘要记载损失接收能量平方根及稳定窗不足。",
+    "evidence_scope": "区块估计在成稿，时间窗调整有摘要。"
+  },
+  {
+    "id": "F086",
+    "family": "086 三线性 Hilbert 变换",
+    "report": "references/R02-structural.md#s2",
+    "modality": "成稿",
+    "context_x": "多尺度局部核在锚点积分为零",
+    "treatment_x": "保留消去并用有限深度吸收。",
+    "context_x_prime": "把核变成绝对值",
+    "treatment_x_prime": "零均值不能按原式使用。",
+    "evidence_scope": "独立支持消去时机；未核对形式化。"
+  },
+  {
+    "id": "F342",
+    "family": "342 四维相容形式",
+    "report": "references/R02-structural.md#s3",
+    "modality": "两版本成稿、勘误、Lean 陈述",
+    "context_x": "允许选择某个上同调类",
+    "treatment_x": "通过正流障碍处理相容形式存在性。",
+    "context_x_prime": "指定一个驯服类",
+    "treatment_x_prime": "修订版加入正配对条件，例 8.6 见严格包含。",
+    "evidence_scope": "修订强；实际 Lean 声明仅存在性。"
+  },
+  {
+    "id": "F266",
+    "family": "266 六维 MUB",
+    "report": "references/R04-certificates.md#c1",
+    "modality": "成稿、执行记录、Lean 范围",
+    "context_x": "全覆盖的参数球内检验两组相容团",
+    "treatment_x": "必要相容图排除任意真解；超限记录全部回退细分。",
+    "context_x_prime": "只限制第二组属于指定 Fourier 族",
+    "treatment_x_prime": "局部排除不能关闭任意复基的量词。",
+    "evidence_scope": "运行恢复有时序；仅核对保存记录说明，Lean 上界五。"
+  },
+  {
+    "id": "F187",
+    "family": "187 Snaky",
+    "report": "references/R04-certificates.md#c2",
+    "modality": "成稿、表与核查器、Lean 范围",
+    "context_x": "一步能令所有子局前提成立，对手只能占一格",
+    "treatment_x": "倒推条件胜局并给出全局策略，核查表重放成功。",
+    "context_x_prime": "对手可同时占两个格",
+    "treatment_x_prime": "本文修改的游戏使双威胁失效。",
+    "evidence_scope": "组合律有成稿和可重放的证书，搜索顺序未知。"
+  },
+  {
+    "id": "F119",
+    "family": "119 Hellinger 收缩",
+    "report": "references/cover-transfer.md#c3",
+    "modality": "成稿、核查器、Lean 范围",
+    "context_x": "违例被归约到区间证书覆盖的固定维域",
+    "treatment_x": "核查全部 21 个初盒，必要时继续分八个子盒。",
+    "context_x_prime": "限制深度为零",
+    "treatment_x_prime": "本次对照产生悬盒，不能判假。",
+    "evidence_scope": "重放附录 B.2 成功；本族 Lean 条目是另一篇稿。"
+  },
+  {
+    "id": "F168",
+    "family": "168 KL 不变性（与 FKL 同族）",
+    "report": "references/reciprocity.md#k1",
+    "modality": "成稿、Lean 范围",
+    "context_x": "可反向比较端点，所有误差非负且严格性可传递",
+    "treatment_x": "互易与端点相等迫使各局部包含取等。",
+    "context_x_prime": "忽略一个坐标的投影",
+    "treatment_x_prime": "本文二阶例可隐藏亏损。",
+    "evidence_scope": "成稿动作有据；Lean 为总定理；无独立族复现。"
+  },
+  {
+    "id": "FW",
+    "family": "分裂八维簇撤稿及两个依赖",
+    "report": "references/R05-withdrawal.md#w1",
+    "modality": "旧稿、撤稿及依赖说明",
+    "context_x": "旧稿假定反向迹改变量为 +1",
+    "treatment_x": "试图调零后调用消去定理。",
+    "context_x_prime": "按一致定向重算得 −1",
+    "treatment_x_prime": "计数 −2m，零计数前提失败，三份稿撤回。",
+    "evidence_scope": "旧稿与通知吻合；原命题真假与修复未知。"
+  },
+  {
+    "id": "FKnot",
+    "family": "双曲纽结",
+    "report": "references/R03-external.md#e1",
+    "modality": "Nature 研究记录、v3 数学证明",
+    "context_x": "粗尺度拟合误差",
+    "treatment_x": "有界体积扭转族的非抵消主项推翻原猜想。",
+    "context_x_prime": "加入注入半径或局部修正",
+    "treatment_x_prime": "成稿给出带退化控制的定理。",
+    "evidence_scope": "过程与成稿强；两态链为本文推演。"
+  },
+  {
+    "id": "FGraph",
+    "family": "Wagner 距离谱猜想",
+    "report": "references/R03-external.md#e2",
+    "modality": "v1 原始论文与图例",
+    "context_x": "近解在高分图中重复长路径和中央星形",
+    "treatment_x": "参数化叶数，得到有限反例。",
+    "context_x_prime": "只增加无约束搜索点数",
+    "treatment_x_prime": "作者已观察 30 点候选仍未越界，转查骨架。",
+    "evidence_scope": "作者动机明确；189/190 叶用有理惯性复算。"
+  },
+  {
+    "id": "FSpectral",
+    "family": "Wagner 距离 Laplacian 同谱",
+    "report": "references/R03-external.md#e2",
+    "modality": "v1 研究记录",
+    "context_x": "目标要求精确同谱",
+    "treatment_x": "记录奖励设计困难，命中具有偶然性。",
+    "context_x_prime": "近似谱值接近",
+    "treatment_x_prime": "并不确保系数全同。",
+    "evidence_scope": "反对照，分桶是本包建议。"
+  },
+  {
+    "id": "FCap",
+    "family": "FunSearch cap set 容量",
+    "report": "references/R03-external.md#e2",
+    "modality": "Nature 论文及作者数据",
+    "context_x": "程序显示分组循环对称",
+    "treatment_x": "核对称性后改变搜索单位，获得更高维见证。",
+    "context_x_prime": "任意加对称闭包",
+    "treatment_x_prime": "可能引入禁形，必须复核可行性。",
+    "evidence_scope": "作者过程明确；不同维数不拆计。"
+  },
+  {
+    "id": "FBin",
+    "family": "FunSearch 在线装箱",
+    "report": "references/R03-external.md#e2",
+    "modality": "Nature 论文",
+    "context_x": "测试输入上的箱数",
+    "treatment_x": "实验得分检验特定分布/数据。",
+    "context_x_prime": "所有输入的竞争比",
+    "treatment_x_prime": "样本未覆盖对抗序列。",
+    "evidence_scope": "对照用途，无统一性能结论。"
+  },
+  {
+    "id": "FKL",
+    "family": "BBDVW 超立方体分解（与 F168 同族）",
+    "report": "references/R03-external.md#e3",
+    "modality": "作者研究记录、v1 证明与后续论文",
+    "context_x": "对称群区间的指定分解",
+    "treatment_x": "以题内递归改写 q 导数，指定分解的公式有证明。",
+    "context_x_prime": "H₃ 的 5-crown",
+    "treatment_x_prime": "缺分解；有限秩计算也不能排除一般秩反例。",
+    "evidence_scope": "原文定理与猜想区分；不据 168 反推任意分解公式。"
+  }
+]

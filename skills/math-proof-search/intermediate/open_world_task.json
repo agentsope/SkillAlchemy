@@ -1,0 +1,54 @@
+{
+  "g": "将研究级证明中的可观察决策蒸馏为面对新题可比较和可放弃的路线",
+  "target": "math-proof-search",
+  "intent": "distill_method",
+  "depth_level": "standard",
+  "interaction": "run all defaults",
+  "primary_domain": "mathematics",
+  "mode": "tool",
+  "S": {
+    "mathematics": [
+      "openai/math 固定快照的目录、成稿、公开摘要、Lean 声明、核查器、修订与撤稿",
+      "其他团队的公开原始论文、作者记录与见证数据"
+    ],
+    "channels": [
+      "GitHub 公开文件",
+      "公开网页与论文"
+    ],
+    "excluded": [
+      "二手转述作数学证据",
+      "模型隐性思维过程",
+      "仅从已发表样本估计成功率"
+    ],
+    "presentation_only": "可检索公共 skill 作结构参考，不参与数学归因"
+  },
+  "C": {
+    "output": "skills/math-proof-search",
+    "format": "中文，短 SKILL.md，按需读证据，任意具备文本上下文的模型可使用",
+    "tools": "读公开原件、文本和本地有限核验；运行时不依赖联网、Lean 或特定 API"
+  },
+  "upstream": "https://github.com/agentsope/SkillAlchemy/tree/0d578390d99a1d28e3658bfb8a33e9555cf0aeca",
+  "lens": [
+    "原题的量词与目标",
+    "进展首次改变的对象",
+    "竞争路线的可区分预测",
+    "失败后的恢复条件",
+    "检验的预算与证据范围",
+    "版本、依赖及跨族转移"
+  ],
+  "intake_assessment": {
+    "density": "rich",
+    "primary_domain": "mathematics",
+    "secondary_context": [
+      "计算机辅助证明",
+      "形式化验证"
+    ],
+    "modalities": {
+      "成稿": "定位实际使用的等式、界、量词及依赖",
+      "删节推理与作者研究记录": "定位得到记录的竞争方案、决策与障碍",
+      "版本及撤稿": "判定哪些假设、符号与依赖发生变动",
+      "程序与形式声明": "核对被计算的有限对象和形式命题覆盖的范围"
+    },
+    "selection": "5 项研究分工，以标准深度进行。4 个执行者并行，部分工作分批完成。"
+  }
+}

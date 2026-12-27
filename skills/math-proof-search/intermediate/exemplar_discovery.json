@@ -1,0 +1,53 @@
+{
+  "status": "degraded",
+  "reason": "skills.sh 的 find-skills 搜索 API 在当前访问通道不可用；改用目录检索＋GitHub 原文件，未取得默认的前 20 名排序。",
+  "scorer": "上游 LEAP/scripts/score_skill.py，自带的 13 分机械评分，仅用于示例筛选",
+  "candidates": [
+    {
+      "skill": "debugging",
+      "score": 13,
+      "source": "https://github.com/jacob-balslev/skills/blob/31474ff4153c88001db5ef6d4a0d64e93af8e0e2/skills/software-engineering-method/debugging/SKILL.md"
+    },
+    {
+      "skill": "systematic-debugging",
+      "score": 13,
+      "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/SKILL.md"
+    },
+    {
+      "skill": "proof-architect",
+      "score": 11,
+      "source": "https://github.com/data-wise/claude-plugins/blob/53abb4cec4aa10b6f88f72f7ee7f12ee1fcddc6d/statistical-research/skills/mathematical/proof-architect/SKILL.md"
+    },
+    {
+      "skill": "theory-proof-sketcher",
+      "score": 10,
+      "source": "https://github.com/jurgendn/agent-skills/blob/8d1a8469e8426b373de2ed4d8a9b6ef2d750c7af/skills/research-reasoning/theory-proof-sketcher/SKILL.md"
+    },
+    {
+      "skill": "lean-proof",
+      "score": 9,
+      "source": "https://github.com/leanprover/skills/blob/7d3da0282e7b724b07620e45cf212f2e05e19334/skills/lean-proof/SKILL.md"
+    },
+    {
+      "skill": "math-reasoning",
+      "score": 9,
+      "source": "https://github.com/lingzhi227/agent-research-skills/blob/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/math-reasoning/SKILL.md"
+    },
+    {
+      "skill": "verification-before-completion",
+      "score": 9,
+      "source": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md"
+    },
+    {
+      "skill": "solo",
+      "score": 4,
+      "source": "https://github.com/anthropics/claude-plugins-official/blob/d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938/plugins/math-proof/skills/solo/SKILL.md"
+    }
+  ],
+  "selected": [
+    "debugging",
+    "systematic-debugging",
+    "proof-architect"
+  ],
+  "usage": "仅参考入口分步、条件与停止规则的组织形式；数学方法从原始研究提炼。"
+}

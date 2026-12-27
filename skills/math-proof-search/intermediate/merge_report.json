@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "skill_mode": "tool",
+  "required_dilemma_cases": 2,
+  "case_groups_with_dilemmas": [
+    "159 密度增益或重置",
+    "087 截面归纳或边界分布",
+    "266 继续加图搜索上限或细分",
+    "双曲纽结继续体积估计或改误差项",
+    "Wagner 继续训练或提取骨架"
+  ],
+  "agents_lost": [],
+  "research_execution": "3 个独立子代理和主代理共 4 个并行执行者，研究计划的 R4/R5 由主代理分批处理。R3 回查 119 的独立正例；综合阶段另对归并和数学条件进行交叉审阅。",
+  "inputs": [
+    "R01-discrete.md",
+    "R02-structural.md",
+    "R03-external.md",
+    "R04-certificates.md",
+    "cover-transfer.md",
+    "reciprocity.md",
+    "R05-withdrawal.md"
+  ],
+  "snapshot": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "status_note": "pass 只表示研究材料达到工具型合并门槛。"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "candidate_id": "X01",
+    "decision_text": "把预计贡献 +1 的反向迹反复插入即可调零",
+    "F_plus": [],
+    "F_minus": [
+      "FW"
+    ],
+    "sigma": "所提无条件规则",
+    "supported": false,
+    "consistent": false,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Exclude",
+    "rationale": "更正后的贡献为 −1，违反消去定理的前提。"
+  },
+  {
+    "candidate_id": "X02",
+    "decision_text": "局部极值界总能按纤维相乘",
+    "F_plus": [],
+    "F_minus": [
+      "F159",
+      "F161"
+    ],
+    "sigma": "所提无条件规则",
+    "supported": false,
+    "consistent": false,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Exclude",
+    "rationale": "缺少分解或独立性；某些图上精确的乘法不能移到一般纤维。"
+  },
+  {
+    "candidate_id": "X03",
+    "decision_text": "样本全过或某个 Lean 文件存在就足以验收全称原题",
+    "F_plus": [],
+    "F_minus": [
+      "F266",
+      "FKL",
+      "FBin"
+    ],
+    "sigma": "所提无条件规则",
+    "supported": false,
+    "consistent": false,
+    "reusable": false,
+    "reuse_basis": "none",
+    "decision": "Exclude",
+    "rationale": "缺整域映射、精确声明或统一保证。"
+  }
+]

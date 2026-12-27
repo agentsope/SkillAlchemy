@@ -1,0 +1,9 @@
+{
+  "name": "math-proof-search",
+  "display_name": "研究数学证明选路",
+  "version": "1.0.0",
+  "skill_mode": "tool",
+  "domain": "mathematics",
+  "language": "zh-CN",
+  "entrypoint": "SKILL.md"
+}

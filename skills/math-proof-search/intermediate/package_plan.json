@@ -1,0 +1,26 @@
+{
+  "runtime": [
+    "SKILL.md",
+    "references/sop_models.md"
+  ],
+  "evidence_reports": [
+    "R01-discrete.md",
+    "R02-structural.md",
+    "R03-external.md",
+    "R04-certificates.md",
+    "cover-transfer.md",
+    "reciprocity.md",
+    "R05-withdrawal.md"
+  ],
+  "human": [
+    "README.md",
+    "references/research_notes.md",
+    "evaluation/README.md"
+  ],
+  "runtime_policy": "入口先提新题路线，索引只在卡点匹配时打开；审计和评测不进入求解上下文。",
+  "classification": {
+    "General": 7,
+    "Scoped": 6,
+    "Exclude": 3
+  }
+}
